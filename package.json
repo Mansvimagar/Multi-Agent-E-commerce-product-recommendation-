@@ -1,0 +1,25 @@
+{
+  "name": "multi-agent-recommendation-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-performance Multi-Agent Product Recommendation Shopping Portal",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "install:all": "yarn install",
+    "dev": "yarn workspace frontend dev & yarn workspace backend start:dev",
+    "build": "yarn workspace frontend build && yarn workspace backend build",
+    "test": "yarn workspace frontend test && yarn workspace backend test",
+    "lint": "yarn workspace frontend lint && yarn workspace backend lint"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}
